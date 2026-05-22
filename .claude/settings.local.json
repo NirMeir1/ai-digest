@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(npm ls *)",
+      "Bash(node --input-type=module -e ' *)",
+      "Bash(node index.js --now)",
+      "Bash(node --check src/aggregator.js)",
+      "Bash(node --check src/fetcher.js)",
+      "Bash(node --check src/sources.js)",
+      "Bash(curl *)",
+      "Bash(dig +short www.geektime.co.il)",
+      "Bash(timeout 10 openssl s_client -connect www.geektime.co.il:443 -servername www.geektime.co.il -brief)",
+      "Bash(npm run *)",
+      "Read(//tmp/**)",
+      "Read(//private/tmp/**)",
+      "Bash(pm2 list *)",
+      "Bash(launchctl list *)",
+      "Bash(npm view *)",
+      "Bash(pm2 --version)",
+      "Bash(pm2 start *)",
+      "Bash(pm2 save *)",
+      "Bash(pm2 startup *)",
+      "Read(//opt/homebrew/lib/node_modules/pm2/bin/**)",
+      "Read(//opt/homebrew/Cellar/node/25.2.1/bin/**)",
+      "Bash(pm2 status *)",
+      "Bash(mv \"/Users/nirmeir/Repositories/untitled folder\" \"/Users/nirmeir/Repositories/ai-digest\")",
+      "Read(//Users/nirmeir/Repositories/**)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}
